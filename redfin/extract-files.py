@@ -84,6 +84,14 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libgooglecamerahwl_impl.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    'vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/mbn_sw.dig': blob_fixup()
+        .sig_replace(
+            '67 2f ab aa ee 59 e0 7d 8b 3b f6 41 b8 80 44 c1 94 a7 6d 87 e7 f7 1d c9 eb b5 31 6a 90 ef 33 30',
+            'ba89f87bb9c43dc75b27f2c75156425c5c898c1e373e9a7223c07393b2bffd56',
+        ),
+    'vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/mbn_sw.txt': blob_fixup()
+        .regex_replace('\r\n', '\n')
+        .patch_file('mbn_sw_txt.patch'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {

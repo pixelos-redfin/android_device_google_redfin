@@ -1735,5 +1735,12 @@ vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/common/Ubigi/pixel
 vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/common/WildCard/pixel_WildCard/mcfg_sw.mbn
 vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/common/WildCard_IMS/pixel_WildCard_IMS/mcfg_sw.mbn
 vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/common/Default/Default/mcfg_sw.mbn
+
+# MBN
+vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/Russia/Beeline/Gen_3GPP/mcfg_sw.mbn|a8837c4907a71d7e89bf2dcca6baa9454b2d88eb
+vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/Russia/MTS/Commercial/RU/mcfg_sw.mbn|7e25bce25ad95ba35686ab2765aaa8bcdae8f65f
+vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/Russia/MegaFon/Commercial/MG/mcfg_sw.mbn|eb516c8fe3470b5017d7cb1c9ef53549e3db1ef6
+vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/Russia/MegaFon/Commercial/RU/mcfg_sw.mbn|1884fdeb97dec5ab626617c73ddb344efce70bfa
+vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/generic/Pixel/Russia/tele2/gen_3gpp/mcfg_sw.mbn|6ca55bac2553c320277b6aa87bba9ab0b6ef10f7
 vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/mbn_sw.dig
 vendor/rfs/msm/mpss/readonly/vendor/mbn/mcfg_sw/mbn_sw.txt

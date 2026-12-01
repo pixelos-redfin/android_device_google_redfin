@@ -1,0 +1,35 @@
+From 9e70c83d803e4ce654f5e3905465091f1af66f10 Mon Sep 17 00:00:00 2001
+From: LineageOS <noreply@lineageos.org>
+Date: Tue, 1 Dec 2026 15:40:40 +0300
+Subject: [PATCH] redfin: Add Russian carrier MBN entries to mbn_sw.txt
+
+---
+ mbn_sw.txt | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+diff --git a/mbn_sw.txt b/mbn_sw.txt
+index 7022f6d..a249a37 100644
+--- a/mbn_sw.txt
++++ b/mbn_sw.txt
+@@ -99,6 +99,11 @@ mcfg_sw/generic/Pixel/NA/Videotron/pixel_VoLTE/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/NA/Visible/C2K/pixel_Commercial/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/NA/Xfinity/C2K/pixel_Commercial/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/PTCRB/pixel_PTCRB/mcfg_sw.mbn
++mcfg_sw/generic/Pixel/Russia/Beeline/Gen_3GPP/mcfg_sw.mbn
++mcfg_sw/generic/Pixel/Russia/MTS/Commercial/RU/mcfg_sw.mbn
++mcfg_sw/generic/Pixel/Russia/MegaFon/Commercial/MG/mcfg_sw.mbn
++mcfg_sw/generic/Pixel/Russia/MegaFon/Commercial/RU/mcfg_sw.mbn
++mcfg_sw/generic/Pixel/Russia/tele2/gen_3gpp/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/SEA/ChunghwaTel/Commercial/pixel_TW/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/SEA/FarEastOne/pixel_Commercial/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/SEA/Singtel/Commercial/pixel_Singapore/mcfg_sw.mbn
+@@ -114,4 +119,4 @@ mcfg_sw/generic/Pixel/common/Global/pixel_Global/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/common/Ubigi/pixel_Ubigi/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/common/WildCard/pixel_WildCard/mcfg_sw.mbn
+ mcfg_sw/generic/Pixel/common/WildCard_IMS/pixel_WildCard_IMS/mcfg_sw.mbn
+-mcfg_sw/generic/common/Default/Default/mcfg_sw.mbn
+\ No newline at end of file
++mcfg_sw/generic/common/Default/Default/mcfg_sw.mbn
+-- 
+2.56.1.windows.1
+
